@@ -5,4 +5,4 @@
 [[https://github.com/yesrod/hoplite/blob/master/screenshots/hoplite-web.PNG]]
 
 ## Settings
-[[https://github.com/yesrod/hoplite/blob/master/screenshots/hoplite-web.PNG]]
+[[https://github.com/yesrod/hoplite/blob/master/screenshots/hoplite-web-settings.PNG]]
