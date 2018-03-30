@@ -1,3 +1,5 @@
 ### HOPLITE
 
+[[Configuration]]
+
 [[Screenshots]]
