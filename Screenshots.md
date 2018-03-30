@@ -1,10 +1,10 @@
 ## LCD output
+On the LCD, the two displayed kegs will rotate through all the defined entries every 
+three seconds or so.
 [[https://github.com/yesrod/hoplite/blob/master/screenshots/hoplite-lcd.jpg]]
 
 ## Web interface
 An example of multiple HX711 units monitoring several kegs.  
-On the LCD, the two displayed kegs will rotate through all the defined entries every 
-three seconds or so.
 
 [[https://github.com/yesrod/hoplite/blob/master/screenshots/hoplite-web.PNG]]
 
