@@ -36,9 +36,9 @@ A basic config looks like this:
     }
   ],
   "co2": {
-    "pd_sck": 12,
+    "pd_sck": 13,
     "offset": 8388608.0,
-    "dout": 13,
+    "dout": 12,
     "refunit": 320.733,
     "size": [
       2.27,
