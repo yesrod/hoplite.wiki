@@ -79,4 +79,6 @@ The ```co2``` section defines the HX711 used to monitor CO2 levels.  This is sim
 
 ```pd_sck```, ```dout```, ```offset``` and ```refunit``` are the same as the keg sensors.  ```--tare``` will set the tare for this sensor as well, and ```--cal``` can be used to calibrate this scale by using the special ```co2``` sensor index.
 
-```size``` is similar to the keg's ```size_name```dictionary.  ```size[0]``` is the CO2 tank's capacity in kg, and ```size[1]``` is the tanks tare weight, also in kg.  Both of these values should be printed on the tank itself.  If they're in pounds, convert them to kilograms before using.
+```size``` is similar to the keg's ```size_name```dictionary.  ```size[0]``` is the CO2 tank's capacity in kg, and ```size[1]``` is the tanks tare weight, also in kg.  Both of these values should be printed on the tank itself.  If either value is in pounds, convert them to kilograms before using.  
+
+**Make sure you weigh your CO2 valve and regulator as well!**  Add the weight of the valve and regulator in kg to the empty ('tare') weight of the CO2 canister.
