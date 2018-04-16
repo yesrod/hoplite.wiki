@@ -1,5 +1,6 @@
 TO-DO:
 -----
+- Automate installation of systemd files during ```python setup.py install```
 - Hardware schematics and notes
 - Temperature and beer level history graphing
 - More configurables via the web interface
