@@ -1,4 +1,4 @@
-TODO:
+TO-DO:
 -----
 - Hardware schematics and notes
 - Temperature and beer level history graphing
