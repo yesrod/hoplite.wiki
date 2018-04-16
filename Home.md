@@ -1,5 +1,7 @@
 ### HOPLITE
 
+[[Hardware]]
+
 [[Configuration]]
 
 [[Screenshots]]
