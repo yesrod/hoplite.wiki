@@ -8,4 +8,4 @@ TO-DO:
   - Percentage, weight, or pints left estimate to right of fill bar (currently weight)
   - Preferred display units for temp and weight (will always use metric internally though)
   - Add/remove kegs/channels/modules, config GPIO ports
-
+- Python 3 compatibility
