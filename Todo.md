@@ -9,4 +9,6 @@ TO-DO:
   - Preferred display units for temp and weight (will always use metric internally though)
   - Add/remove kegs/channels/modules, config GPIO ports
 - Python 3 compatibility
-- Web-based API, for integration into other systems, and maybe to replace POSIX IPC for web interface
+- Web-based (REST, SOAP, etc.) API, for integration into other systems, and maybe to replace POSIX IPC
+- Expanded weight dictionary stored in a separate config file, for better accuracy
+  - Sizes by weight and manufacturer (Bud quarter barrel, Angry Orchard half barrel, etc.)
