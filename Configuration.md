@@ -7,6 +7,7 @@ If the config doesn't exist, Hoplite will create a sample config at that locatio
 A basic config looks like this:
 ```
 {
+  "weight_mode": "as_kg_gross",
   "hx": [
     {
       "channels": {
