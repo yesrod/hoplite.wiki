@@ -48,6 +48,15 @@ A basic config looks like this:
 }
 ```
 
+### Global config options
+#### ```weight_mode```
+Determines the format of the weight output.  This is printed below the fill bar on the LCD, and to the right of the fill bar on the web interface.
+
+Valid options are:
+- 'as_kg_gross': Raw weight in kg
+- 'as_kg_net': Raw weight in kg, compensated for empty keg weight
+- 'as_pint': Rough estimate of remaining pints
+
 ### ```hx``` 
 The ```hx``` object defines parameters for each HX711 module used to monitor keg weight.  It is an array of objects where each object defines another HX711.  You can monitor up to two kegs per HX711, if you have a two-channel version.  The channels are defined as ```A``` and ```B```, like the labels on the module itself.
 
