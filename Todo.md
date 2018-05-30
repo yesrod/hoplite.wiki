@@ -2,12 +2,12 @@ TO-DO:
 -----
 - Automate installation of systemd files during ```python setup.py install```
   - Or, have ```python -m hoplite --install-systemd``` do it after install
-- Hardware schematics and notes
-- Temperature and beer level history graphing
+- Hardware schematics and better notes
+- Temperature and beer level history graphing (planned for 1.1)
 - More configurables via the web interface
-  - Percentage, weight, or pints left estimate to right of fill bar (currently weight)
-  - Preferred display units for temp and weight (will always use metric internally though)
-  - Add/remove kegs/channels/modules, config GPIO ports
+  - Percentage, ~~weight, or pints left estimate~~ to right of fill bar
+  - Preferred display units for temp (°C, °F) and weight (lb or kg) (will always use metric internally though)
+  - Add/remove kegs/channels/modules, and configure GPIO ports
 - Python 3 compatibility
 - Web-based (REST, SOAP, etc.) API, for integration into other systems, and maybe to replace POSIX IPC
 - Expanded weight dictionary stored in a separate config file, for better accuracy
