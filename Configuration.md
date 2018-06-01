@@ -57,6 +57,7 @@ Valid options are:
 - ```as_kg_gross```: Raw weight in kg
 - ```as_kg_net```: Raw weight in kg, compensated for empty keg weight
 - ```as_pint```: Rough estimate of remaining pints
+- ```as_pct```: Percentage of keg remaining
 
 ### ```hx``` 
 The ```hx``` object defines parameters for each HX711 module used to monitor keg weight.  It is an array of objects where each object defines another HX711.  You can monitor up to two kegs per HX711, if you have a two-channel version.  The channels are defined as ```A``` and ```B```, like the labels on the module itself.
