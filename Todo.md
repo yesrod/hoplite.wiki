@@ -12,3 +12,4 @@ TO-DO:
   - Temperature and beer level history graphing via API and external software (Graphite?)
 - Expanded weight dictionary stored in a separate config file, for better accuracy
   - Sizes by weight and manufacturer (Bud quarter barrel, Angry Orchard half barrel, etc.)
+- Allow tare by channel, similar to calibration
