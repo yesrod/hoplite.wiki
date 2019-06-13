@@ -20,4 +20,5 @@ TO-DO:
   - Move HX711 from external library into own class
   - Use PiGPIO interrupt callbacks on the ready line to handle reading - should avoid bad value issues
   - Move the read function out into its own subprocess, similar to web interface
+- Convert config to YAML?  Easier to read than JSON is...
 
