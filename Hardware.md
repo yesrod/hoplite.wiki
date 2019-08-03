@@ -1,6 +1,12 @@
-HARDWARE
---------
-Currently Hoplite is set up to use:
+HARDWARE V1
+-----------
+I am working on actual schematics and circuit board layouts for the various
+components.  Once designs are finalized, they will be posted here.  The new
+hardware will be a major improvement over the current prototypes.
+
+HARDWARE V0
+-----------
+Currently Hoplite supports:
 - One Raspberry Pi (tested with a Pi Zero W and a Pi 3 Model B), running 
   latest Raspbian
 - One LCD based on an ST7735 controller, resolution 160x128
