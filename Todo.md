@@ -21,4 +21,7 @@ TO-DO:
   - Use PiGPIO interrupt callbacks on the ready line to handle reading - should avoid bad value issues
   - Move the read function out into its own subprocess, similar to web interface
 - Convert config to YAML?  Easier to read than JSON is...
+- Investigate alternate weight data sources that are less janky than the HX711
+  - NAU7802 https://www.nuvoton.com/resource-files/NAU7802%20Data%20Sheet%20V1.7.pdf
+
 
