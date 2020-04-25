@@ -4,6 +4,11 @@ I am working on actual schematics and circuit board layouts for the various
 components.  Once designs are finalized, they will be posted here.  The new
 hardware will be a major improvement over the current prototypes.
 
+Current schematics:
+[Breakout board](schematics/hoplite-breakout.svg)
+[Weight module](schematics/hoplite-weight-module.svg)
+[Platform module](schematics/hoplite-platform-module.svg)
+
 HARDWARE V0
 -----------
 Currently Hoplite supports:
