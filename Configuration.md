@@ -2,52 +2,7 @@
 
 By default Hoplite looks in the current directory for a file named ```config.json```.  A specific configuration file can be selected with the ```--config``` argument.  
 
-If the config doesn't exist, Hoplite will create a sample config at that location.  The sample config is set up for one HX711 module for kegs (with two kegs, one per channel) and one for CO2 monitoring.  If that's all you're planning to monitor, you can just edit the sample config to set ```pd_sck``` and ```dout``` for your modules, and use the web interface to configure the rest.
-
-A basic config looks like this:
-```
-{
-  "weight_mode": "as_kg_gross",
-  "hx": [
-    {
-      "channels": {
-        "A": {
-          "refunit": 21.217021276595744,
-          "offset": 8059412.0,
-          "size_name": "half_bbl",
-          "name": "Yuengling",
-          "size": [
-            58.6,
-            13.6
-          ]
-        },
-        "B": {
-          "refunit": 5.046808510638298,
-          "offset": 8452395.0,
-          "size_name": "sixth_bbl",
-          "name": "Angry Orchard",
-          "size": [
-            19.5,
-            7.5
-          ]
-        }
-      },
-      "pd_sck": 6,
-      "dout": 5
-    }
-  ],
-  "co2": {
-    "pd_sck": 13,
-    "offset": 8388608.0,
-    "dout": 12,
-    "refunit": 320.733,
-    "size": [
-      2.27,
-      1.8
-    ]
-  }
-}
-```
+If the config doesn't exist, Hoplite will create an empty config at that location.  You'll need to use the [[API]] to set up the rest.
 
 ### Global config options
 #### ```weight_mode```
