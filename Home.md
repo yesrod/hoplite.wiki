@@ -7,5 +7,3 @@
 [[API]]
 
 [[Screenshots]]
-
-[[To-do list|Todo]]
