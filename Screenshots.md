@@ -16,7 +16,7 @@ actually exist (hence the ghost names).
 
 ## Settings
 An example of configuring multiple kegs.  Names and sizes can be set here, though the
-rest of the configuration requires manually editing the config file.
+rest of the configuration requires manually adding entries via the API.
 
 [[screenshots/hoplite-web-settings.PNG]]
 
