@@ -12,46 +12,51 @@ server.
 Get all configs and data
 ========================
 ```
-pi@hoplite:~ $ curl -X GET -s http://127.0.0.1:5000/v1/hx/
+pi@hoplite:~ $ curl -X GET -s http://127.0.0.1:5000/v1/ | jq
 {
-  "code": 200, 
+  "code": 200,
   "data": {
-    "hx_list": [
-      {
-        "channels": {
-          "A": {
-            "co2": false, 
-            "name": "Yuengling", 
-            "offset": 298472, 
-            "refunit": 20.958, 
-            "size": "custom", 
-            "tare": 9.7, 
-            "volume": 29.3, 
-            "weight": 9179
-          }
-        }, 
-        "dout": 5, 
-        "pd_sck": 6
-      }, 
-      {
-        "channels": {
-          "A": {
-            "co2": true, 
-            "name": "CO2", 
-            "offset": 128516, 
-            "refunit": 21.401, 
-            "size": "custom", 
-            "tare": 4.82, 
-            "volume": 2.27, 
-            "weight": 6194
-          }
-        }, 
-        "dout": 12, 
-        "pd_sck": 13
-      }
-    ]
-  }, 
-  "message": null, 
+    "v1": {
+      "display": "st7735",
+      "hx_list": [
+        {
+          "channels": {
+            "A": {
+              "co2": false,
+              "name": "American Wheat",
+              "offset": 297569.1111111111,
+              "refunit": 21.189888888888877,
+              "size": "corny",
+              "tare": 4,
+              "volume": 18.9,
+              "weight": 4610
+            }
+          },
+          "dout": 5,
+          "pd_sck": 6
+        },
+        {
+          "channels": {
+            "A": {
+              "co2": true,
+              "name": "CO2",
+              "offset": 128814.44444444444,
+              "refunit": 21.39255555555556,
+              "size": "custom",
+              "tare": 4.82,
+              "volume": 2.27,
+              "weight": 5921
+            }
+          },
+          "dout": 12,
+          "pd_sck": 13
+        }
+      ],
+      "temp": 0,
+      "weight_mode": "as_kg_net"
+    }
+  },
+  "message": null,
   "status": "ok"
 }
 ```
