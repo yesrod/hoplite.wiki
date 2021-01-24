@@ -1,16 +1,16 @@
 HARDWARE V1
 -----------
-I am working on actual schematics and circuit board layouts for the various
-components.  Once designs are finalized, they will be posted here.  The new
-hardware will be a major improvement over the current prototypes.
+I've ordered PCBs using the following KiCAD projects and they work well in my setup.
+In the future I may work up some 3D printable enclosures.
 
 Current schematics:
 
-[Breakout board](schematics/hoplite-breakout.svg)
+[Breakout board](schematics/hoplite-breakout.zip) [(Schematic)](schematics/hoplite-breakout.svg)
 
-[Weight module](schematics/hoplite-weight-module.svg)
+[Weight module](schematics/hoplite-weight-module.zip) [(Schematic)](schematics/hoplite-weight-module.zip)
 
-[Platform module](schematics/hoplite-platform-module.svg)
+[Platform module](schematics/hoplite-platform-module.zip) [(Schematic)](schematics/hoplite-platform-module.zip)
+
 
 HARDWARE V0
 -----------
