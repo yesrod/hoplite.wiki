@@ -7,9 +7,9 @@ Current schematics:
 
 [Breakout board](schematics/hoplite-breakout.zip) [(Schematic)](schematics/hoplite-breakout.svg)
 
-[Weight module](schematics/hoplite-weight-module.zip) [(Schematic)](schematics/hoplite-weight-module.zip)
+[Weight module](schematics/hoplite-weight-module.zip) [(Schematic)](schematics/hoplite-weight-module.svg)
 
-[Platform module](schematics/hoplite-platform-module.zip) [(Schematic)](schematics/hoplite-platform-module.zip)
+[Platform module](schematics/hoplite-platform-module.zip) [(Schematic)](schematics/hoplite-platform-module.svg)
 
 
 HARDWARE V0
